@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SncfWebApp.Api/SncfWebApp.Api.csproj" />
+    <Project Path="src/SncfWebApp.Application/SncfWebApp.Application.csproj" />
+    <Project Path="src/SncfWebApp.Domain/SncfWebApp.Domain.csproj" />
+    <Project Path="src/SncfWebApp.Infrastructure/SncfWebApp.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SncfWebApp.Api.IntegrationTests/SncfWebApp.Api.IntegrationTests.csproj" />
+    <Project Path="tests/SncfWebApp.Application.Tests/SncfWebApp.Application.Tests.csproj" />
+    <Project Path="tests/SncfWebApp.Architecture.Tests/SncfWebApp.Architecture.Tests.csproj" />
+    <Project Path="tests/SncfWebApp.Domain.Tests/SncfWebApp.Domain.Tests.csproj" />
+    <Project Path="tests/SncfWebApp.Infrastructure.IntegrationTests/SncfWebApp.Infrastructure.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,18 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/SncfWebApp.Api/Dockerfile
+    container_name: sncf-webapp-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT}
+      ConnectionStrings__SncfDb: "Host=sncf-db;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}"
+    ports:
+      - "5080:8080"
+    networks:
+      - sncf_net
+
+networks:
+  sncf_net:
+    external: true
+    name: ${SNCF_NETWORK}
